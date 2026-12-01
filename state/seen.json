@@ -15,6 +15,11 @@
    "status": "captcha",
    "udlejer": "Cityapartment"
   },
+  "https://cityapartment.dk/da/cityapartments/gammel-jernbanevej-1-3-th/": {
+   "adresse": "Gammel Jernbanevej 1, 3. Th.",
+   "fundet": "2026-12-01T12:10+00:00",
+   "udlejer": "Cityapartment"
+  },
   "https://cityapartment.dk/da/cityapartments/kildevej-12-2-tv/": {
    "adresse": "Kildevej 12, 2. Tv.",
    "fundet": "2026-11-26T13:25+00:00",
