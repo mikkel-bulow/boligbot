@@ -181,6 +181,18 @@
    "status": "mail",
    "udlejer": "Wanamove"
   },
+  "https://wanamove.dk/for-udlejer/4-boliger/330-2v-amager-centret-ledig-nu/": {
+   "adresse": "2V, Amager Centret, ledig nu",
+   "fundet": "2026-12-03T16:50+00:00",
+   "status": "set",
+   "udlejer": "Wanamove"
+  },
+  "https://wanamove.dk/for-udlejer/4-boliger/331-fuglekvarteret-2v-ydre-noerrebro/": {
+   "adresse": "Fuglekvarteret, 2V, ydre Nørrebro",
+   "fundet": "2026-12-03T16:50+00:00",
+   "status": "mail",
+   "udlejer": "Wanamove"
+  },
   "https://www.taurus.dk/boligudlejning/lejebolig/?id=12755": {
    "adresse": "Bolig (Frederiksberg)",
    "fundet": "2026-11-26T13:25+00:00",
