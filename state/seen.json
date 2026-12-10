@@ -238,6 +238,18 @@
    "status": "mail",
    "udlejer": "Wanamove"
   },
+  "https://wanamove.dk/for-udlejer/4-boliger/332-oesterbro-2v-vsoeerne-kbh-oe/": {
+   "adresse": "Østerbro, 2V v/søerne, Kbh. Ø",
+   "fundet": "2026-12-10T12:01+00:00",
+   "status": "mail",
+   "udlejer": "Wanamove"
+  },
+  "https://wanamove.dk/for-udlejer/4-boliger/333-fuglekvarteret-2v-ydre-noerrebro---ny/": {
+   "adresse": "Fuglekvarteret, 2V, ydre Nørrebro - NY",
+   "fundet": "2026-12-10T12:01+00:00",
+   "status": "mail",
+   "udlejer": "Wanamove"
+  },
   "https://www.taurus.dk/boligudlejning/lejebolig/?id=12755": {
    "adresse": "Bolig (Frederiksberg)",
    "fundet": "2026-11-26T13:25+00:00",
