@@ -45,6 +45,13 @@
    "fundet": "2026-12-03T09:50+00:00",
    "udlejer": "Cityapartment"
   },
+  "https://cityapartment.dk/da/cityapartments/lille-strandstraede-24-2-th/": {
+   "adresse": "Lille Strandstræde 24, 2. Th.",
+   "forsoegt": "2026-12-11T13:40+00:00",
+   "fundet": "2026-12-11T13:40+00:00",
+   "status": "mail",
+   "udlejer": "Cityapartment"
+  },
   "https://cityapartment.dk/da/cityapartments/oesterbrogade-91-3-tv/": {
    "adresse": "Østerbrogade 91, 3. Tv.",
    "fundet": "2026-12-08T14:31+00:00",
